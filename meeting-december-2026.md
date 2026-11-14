@@ -4,7 +4,7 @@ title: December 2026 Meeting
 lang: en
 permalink: /meeting-december-2026/
 ref: meeting-december-2026
-last_modified_at: 2026-11-13
+last_modified_at: 2026-11-14
 parent_title: Meetings
 parent_url: /meetings/
 event_name: "December 2026 Meeting: César A. Zapata Lozada on Cabo Rojo Death Records (1833 to 1838)"
@@ -50,6 +50,7 @@ Join us as César A. Zapata Lozada discusses his new book, <em>Parroquia San Mig
 ### What We Will Discuss
 
 - **His new book**: The Cabo Rojo death records of 1833 to 1838 and how the volume came together
+- **Demographic information**: What the book's death records reveal about the people recorded, and the origins and meaning of what a *libro de defunciones* contains
 - **Research and sources**: The records and methods behind the work
 - **Questions from the group**: Ask César about your own research
 

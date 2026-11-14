@@ -4,7 +4,7 @@ title: Reunión de Diciembre 2026
 lang: es
 permalink: /es/reunion-diciembre-2026/
 ref: meeting-december-2026
-last_modified_at: 2026-11-13
+last_modified_at: 2026-11-14
 parent_title: Reuniones
 parent_url: /es/reuniones/
 event_name: "Reunión de Diciembre 2026: César A. Zapata Lozada sobre los Registros de Defunción de Cabo Rojo (1833 a 1838)"
@@ -50,6 +50,7 @@ event_status: "EventScheduled"
 ### Temas a Tratar
 
 - **Su nuevo libro**: Los registros de defunción de Cabo Rojo de 1833 a 1838 y cómo se desarrolló el volumen
+- **Información demográfica**: Lo que revelan los registros de defunción del libro sobre las personas inscritas, y el origen y el significado de lo que contiene un *libro de defunciones*
 - **Investigación y fuentes**: Los documentos y métodos detrás de la obra
 - **Preguntas del grupo**: Pregúntale a César sobre tu propia investigación
 
