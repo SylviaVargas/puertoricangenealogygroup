@@ -5,7 +5,7 @@ description: "Free monthly virtual meetings for Puerto Rican genealogy researche
 lang: en
 permalink: /meetings/
 ref: meetings
-last_modified_at: 2026-11-13
+last_modified_at: 2026-12-22
 ---
 
 ## Join Our Virtual Meetings
@@ -31,21 +31,32 @@ PuertoRicanGenealogy.org hosts regular virtual meetings where members can learn,
 
 <div id="upcoming-meeting" class="meeting-card">
   <div class="meeting-card-label">Upcoming Meeting</div>
-  <h3><a href="{{ '/meeting-december-2026/' | relative_url }}">December 2026 Meeting: César A. Zapata Lozada on Cabo Rojo Death Records (1833 to 1838)</a></h3>
-  <p>César A. Zapata Lozada discusses his new book on the death records of the San Miguel Arcángel parish in Cabo Rojo.</p>
+  <h3><a href="{{ '/meeting-january-2027/' | relative_url }}">January 2027 Meeting: Members' Sharing Night</a></h3>
+  <p>An open evening for members to share discoveries, brick walls, and research goals for the new year. No guest speaker.</p>
   <div class="meeting-card-details">
-    <span>Monday, December 14, 2026</span>
+    <span>Monday, January 11, 2027</span>
     <span>7:00 PM EST / 8:00 PM PR / 4:00 PM PST</span>
   </div>
   <a href="https://us06web.zoom.us/meeting/register/chSyaQqxRzSxOaeXxJmM0Q" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Register Now</a>
 </div>
 
-<div id="next-meeting" class="meeting-card">
-  <div class="meeting-card-label">Next Meeting</div>
-  <h3><a href="{{ '/meeting-january-2027/' | relative_url }}">January 2027 Meeting: Members' Sharing Night</a></h3>
-  <p>An open evening for members to share discoveries, brick walls, and research goals for the new year. No guest speaker.</p>
+<div id="february-2027" class="meeting-card">
+  <div class="meeting-card-label">Save the Date</div>
+  <h3>February 2027 Meeting: Speaker TBD</h3>
+  <p>Speaker and topic will be announced once confirmed. Registration is open now.</p>
   <div class="meeting-card-details">
-    <span>Monday, January 11, 2027</span>
+    <span>Monday, February 8, 2027</span>
+    <span>7:00 PM EST / 8:00 PM PR / 4:00 PM PST</span>
+  </div>
+  <a href="https://us06web.zoom.us/meeting/register/chSyaQqxRzSxOaeXxJmM0Q" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Register Now</a>
+</div>
+
+<div id="march-2027" class="meeting-card">
+  <div class="meeting-card-label">Save the Date</div>
+  <h3>March 2027 Meeting: Speaker TBD</h3>
+  <p>Speaker and topic will be announced once confirmed. Registration is open now.</p>
+  <div class="meeting-card-details">
+    <span>Monday, March 8, 2027</span>
     <span>7:00 PM EST / 8:00 PM PR / 4:00 PM PST</span>
   </div>
   <a href="https://us06web.zoom.us/meeting/register/chSyaQqxRzSxOaeXxJmM0Q" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Register Now</a>
@@ -91,8 +102,8 @@ We meet on the second Monday of the month. Topics and speakers will be announced
 | Date (Monday) | Eastern | Puerto Rico (AST) | Pacific | Topic |
 |---------------|---------|-------------------|---------|-------|
 | January 11 | 7:00 PM EST | 8:00 PM | 4:00 PM PST | [Members' Sharing Night](/meeting-january-2027/) |
-| February 8 | 7:00 PM EST | 8:00 PM | 4:00 PM PST | To be announced |
-| March 8 | 7:00 PM EST | 8:00 PM | 4:00 PM PST | To be announced |
+| February 8 | 7:00 PM EST | 8:00 PM | 4:00 PM PST | Speaker TBD |
+| March 8 | 7:00 PM EST | 8:00 PM | 4:00 PM PST | Speaker TBD |
 | April 12 | 7:00 PM EDT | 7:00 PM | 4:00 PM PDT | To be announced |
 | May 10 | 7:00 PM EDT | 7:00 PM | 4:00 PM PDT | To be announced |
 | June 14 | 7:00 PM EDT | 7:00 PM | 4:00 PM PDT | To be decided |
@@ -107,6 +118,7 @@ We meet on the second Monday of the month. Topics and speakers will be announced
 
 #### 2026
 
+- December 2026: "Cabo Rojo Death Records (1833 to 1838)" with César A. Zapata Lozada, on his new book about the San Miguel Arcángel parish
 - November 2026: "A Conversation with Dr. Antonio Sotomayor," an informal interview followed by questions from the group
 - October 2026: "DNA and Puerto Rican Genealogy, Part 2" with Cary Bright
 - September 2026: "DNA and Puerto Rican Genealogy, Part 1" with Cary Bright

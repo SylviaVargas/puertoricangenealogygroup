@@ -5,7 +5,7 @@ description: "Reuniones virtuales mensuales gratuitas para investigadores de gen
 lang: es
 permalink: /es/reuniones/
 ref: meetings
-last_modified_at: 2026-11-13
+last_modified_at: 2026-12-22
 ---
 
 ## Únete a Nuestras Reuniones Virtuales
@@ -31,21 +31,32 @@ El PuertoRicanGenealogy.org organiza reuniones virtuales regulares donde los mie
 
 <div id="proxima-reunion" class="meeting-card">
   <div class="meeting-card-label">Próxima Reunión</div>
-  <h3><a href="{{ '/es/reunion-diciembre-2026/' | relative_url }}">Reunión de Diciembre 2026: César A. Zapata Lozada sobre los Registros de Defunción de Cabo Rojo (1833 a 1838)</a></h3>
-  <p>César A. Zapata Lozada habla sobre su nuevo libro acerca de los registros de defunción de la parroquia San Miguel Arcángel de Cabo Rojo.</p>
+  <h3><a href="{{ '/es/reunion-enero-2027/' | relative_url }}">Reunión de Enero 2027: Noche de Intercambio entre Miembros</a></h3>
+  <p>Una noche abierta para que los miembros compartan descubrimientos, obstáculos y metas de investigación del nuevo año. Sin orador invitado.</p>
   <div class="meeting-card-details">
-    <span>Lunes, 14 de diciembre de 2026</span>
+    <span>Lunes, 11 de enero de 2027</span>
     <span>7:00 PM EST / 8:00 PM PR / 4:00 PM PST</span>
   </div>
   <a href="https://us06web.zoom.us/meeting/register/chSyaQqxRzSxOaeXxJmM0Q" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Regístrate Ahora</a>
 </div>
 
-<div id="siguiente-reunion" class="meeting-card">
-  <div class="meeting-card-label">Siguiente Reunión</div>
-  <h3><a href="{{ '/es/reunion-enero-2027/' | relative_url }}">Reunión de Enero 2027: Noche de Intercambio entre Miembros</a></h3>
-  <p>Una noche abierta para que los miembros compartan descubrimientos, obstáculos y metas de investigación del nuevo año. Sin orador invitado.</p>
+<div id="febrero-2027" class="meeting-card">
+  <div class="meeting-card-label">Reserva la Fecha</div>
+  <h3>Reunión de Febrero 2027: Orador por anunciar</h3>
+  <p>El orador y el tema se anunciarán cuando se confirmen. La inscripción ya está abierta.</p>
   <div class="meeting-card-details">
-    <span>Lunes, 11 de enero de 2027</span>
+    <span>Lunes, 8 de febrero de 2027</span>
+    <span>7:00 PM EST / 8:00 PM PR / 4:00 PM PST</span>
+  </div>
+  <a href="https://us06web.zoom.us/meeting/register/chSyaQqxRzSxOaeXxJmM0Q" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Regístrate Ahora</a>
+</div>
+
+<div id="marzo-2027" class="meeting-card">
+  <div class="meeting-card-label">Reserva la Fecha</div>
+  <h3>Reunión de Marzo 2027: Orador por anunciar</h3>
+  <p>El orador y el tema se anunciarán cuando se confirmen. La inscripción ya está abierta.</p>
+  <div class="meeting-card-details">
+    <span>Lunes, 8 de marzo de 2027</span>
     <span>7:00 PM EST / 8:00 PM PR / 4:00 PM PST</span>
   </div>
   <a href="https://us06web.zoom.us/meeting/register/chSyaQqxRzSxOaeXxJmM0Q" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Regístrate Ahora</a>
@@ -91,8 +102,8 @@ Nos reunimos el segundo lunes de cada mes. Los temas y oradores se anunciarán a
 | Fecha (lunes) | Este | Puerto Rico (AST) | Pacífico | Tema |
 |---------------|------|-------------------|----------|------|
 | 11 de enero | 7:00 PM EST | 8:00 PM | 4:00 PM PST | [Noche de Intercambio entre Miembros](/es/reunion-enero-2027/) |
-| 8 de febrero | 7:00 PM EST | 8:00 PM | 4:00 PM PST | Por anunciar |
-| 8 de marzo | 7:00 PM EST | 8:00 PM | 4:00 PM PST | Por anunciar |
+| 8 de febrero | 7:00 PM EST | 8:00 PM | 4:00 PM PST | Orador por anunciar |
+| 8 de marzo | 7:00 PM EST | 8:00 PM | 4:00 PM PST | Orador por anunciar |
 | 12 de abril | 7:00 PM EDT | 7:00 PM | 4:00 PM PDT | Por anunciar |
 | 10 de mayo | 7:00 PM EDT | 7:00 PM | 4:00 PM PDT | Por anunciar |
 | 14 de junio | 7:00 PM EDT | 7:00 PM | 4:00 PM PDT | Por decidir |
@@ -107,6 +118,7 @@ Nos reunimos el segundo lunes de cada mes. Los temas y oradores se anunciarán a
 
 #### 2026
 
+- Diciembre 2026: "Registros de Defunción de Cabo Rojo (1833 a 1838)" con César A. Zapata Lozada, sobre su nuevo libro acerca de la parroquia San Miguel Arcángel
 - Noviembre 2026: "Una Conversación con el Dr. Antonio Sotomayor," una entrevista informal seguida de preguntas del grupo
 - Octubre 2026: "ADN y Genealogía Puertorriqueña, Parte 2" con Cary Bright
 - Septiembre 2026: "ADN y Genealogía Puertorriqueña, Parte 1" con Cary Bright
