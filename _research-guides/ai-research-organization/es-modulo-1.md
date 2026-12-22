@@ -6,7 +6,7 @@ difficulty: beginner
 lang: es
 permalink: /es/guias-investigacion/ia-investigacion-organizacion-modulo-1/
 ref: ai-research-organization-module-1
-last_modified_at: 2026-03-05
+last_modified_at: 2026-12-22
 related_guides:
   - /es/recursos/inicio-rapido-gemini-claude/
   - /es/ia-mejores-practicas/
@@ -115,7 +115,7 @@ Puedes guardar esto en las Instrucciones Personalizadas de Claude o en las Gemas
 
 **Para Gemini:** Ve a **Actividad de Gemini Apps** en la configuración de tu cuenta de Google y desactívala (**OFF**) para evitar que tus conversaciones se usen para entrenamiento.
 
-**Para Claude:** Ve a **Configuración > Privacidad**. Las conversaciones del nivel gratuito no se usan para entrenamiento de forma predeterminada.
+**Para Claude:** Revisa la opción de mejora del modelo (**Model Improvement**) en **Configuración > Privacidad** y elige si tus conversaciones pueden usarse para el entrenamiento.
 
 ---
 

@@ -6,7 +6,7 @@ difficulty: beginner
 lang: en
 permalink: /research-guides/ai-research-organization-module-1/
 ref: ai-research-organization-module-1
-last_modified_at: 2026-03-05
+last_modified_at: 2026-12-22
 related_guides:
   - /resources/ai-quick-reference-gemini-claude/
   - /ai-best-practices/
@@ -115,7 +115,7 @@ You can save this in Claude's Custom Instructions or Gemini's Gems (Gemini Advan
 
 **For Gemini:** Go to **Gemini Apps Activity** in your Google account settings and turn it **OFF** to prevent your conversations from being used for training.
 
-**For Claude:** Go to **Settings > Privacy**. Free-tier conversations are not used for training by default.
+**For Claude:** Check the **Model Improvement** setting under **Settings > Privacy** and choose whether your chats may be used for training.
 
 ---
 

@@ -22,7 +22,7 @@ A practical handout from <a href="https://teachinggenealogistsai.com" target="_b
 
 **Gemini:** Go to <a href="https://gemini.google.com" target="_blank" rel="noopener noreferrer"><em>gemini.google.com</em></a>. Sign in with your Google account. To protect your data, go to **Gemini Apps Activity** in your Google account settings and toggle activity **OFF**.
 
-**Claude:** Go to <a href="https://claude.ai" target="_blank" rel="noopener noreferrer"><em>claude.ai</em></a>. Create a free account. Review **Settings > Privacy** to manage how your data is used. Claude does not use free-tier conversations to train its model by default.
+**Claude:** Go to <a href="https://claude.ai" target="_blank" rel="noopener noreferrer"><em>claude.ai</em></a>. Create a free account. Check the **Model Improvement** setting under **Settings > Privacy** and choose whether your chats may be used for training.
 
 **The Golden Rule:** Always treat AI output as a **draft**. It is never evidence. Verify every fact against original sources.
 
