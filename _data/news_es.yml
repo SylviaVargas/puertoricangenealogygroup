@@ -13,9 +13,16 @@
 # Mantenimiento: agregar entradas nuevas al inicio. Cambiar featured anterior a false.
 # Para archivar: mover entradas con más de ~12 meses a _data/news_es_archive_YYYY.yml
 
-- date: 2026-11-13
+- date: 2026-12-22
   category: funciones
   featured: true
+  title: "Página de Aguadilla: Nueve Recursos de Archivo Nuevos"
+  body: "La página del municipio de Aguadilla ahora enlaza nueve documentos más del Archivo Digital de Aguadilla, entre ellos el primer libro de matrimonios de la parroquia, las genealogías de la familia Reichard y un ensayo sobre las familias del pueblo en 1827."
+  link: /es/guia-municipios/aguadilla/
+
+- date: 2026-11-13
+  category: funciones
+  featured: false
   title: "Próxima Reunión: Enero 2027, Noche de Intercambio entre Miembros"
   body: "Nuestra reunión de enero ya está abierta para registro. Únete a nosotros el lunes 11 de enero para una noche abierta de descubrimientos, obstáculos y metas de investigación del nuevo año."
   link: /es/reunion-enero-2027/

@@ -12,9 +12,16 @@
 #
 # Maintenance: add new entries at the top. Move old featured to non-featured.
 # To archive: move entries older than ~12 months to _data/news_archive_YYYY.yml
-- date: 2026-11-13
+- date: 2026-12-22
   category: features
   featured: true
+  title: "Aguadilla Page: Nine New Archive Resources"
+  body: "The Aguadilla municipality page now links to nine more items from the Archivo Digital de Aguadilla, including the parish's first marriage book, the Reichard family genealogies, and an essay on the town's households in 1827."
+  link: /tools/municipality-guide/aguadilla/
+
+- date: 2026-11-13
+  category: features
+  featured: false
   title: "Upcoming: January 2027 Meeting, Members' Sharing Night"
   body: "Our January meeting is open for registration. Join us on Monday, January 11 for an open evening of member discoveries, brick walls, and research goals for the new year."
   link: /meeting-january-2027/

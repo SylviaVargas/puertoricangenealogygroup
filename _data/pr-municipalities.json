@@ -324,6 +324,55 @@
         "description_es": "Publicado en línea en diciembre de 2022. Contiene bautismos, matrimonios y entierros de la parroquia de Aguadilla (1780–1843)."
       },
       {
+        "title": "Primer Libro Parroquial de Matrimonios de Aguadilla",
+        "url": "https://archivoaguadilla.org/2025/06/primer-libro-parroquial-de-matrimonios-de-aguadilla/",
+        "type": "Parish Records",
+        "description": "The first marriage book of San Carlos Borromeo parish, with a transcription. Archivo Digital de Aguadilla.",
+        "description_es": "El primer libro de matrimonios de la parroquia San Carlos Borromeo, con una transcripción. Archivo Digital de Aguadilla."
+      },
+      {
+        "title": "Genealogía de las Familias Aguadillanas (Herman Reichard Esteves)",
+        "url": "https://archivoaguadilla.org/2025/06/genealogia-de-las-familias-aguadillanas-por-herman-reichard-estevez/",
+        "type": "Genealogy Research",
+        "description": "Aguadilla families compiled from parish and civil marriage records, with spouses, origins, parents, and folio references. Confirm entries against the original registers.",
+        "description_es": "Familias de Aguadilla recopiladas de actas de matrimonio parroquiales y civiles, con contrayentes, procedencia, padres y folios. Confirma cada entrada en los registros originales."
+      },
+      {
+        "title": "Listado de Aguadillanos (Haydée E. Reichard)",
+        "url": "https://archivoaguadilla.org/2025/06/registro-de-aguadillanos-recopilado-por-haydee-reichard/",
+        "type": "Genealogy Research",
+        "description": "Alphabetical list of people born, baptized, married, or deceased in Aguadilla, compiled from church, civil, and other records.",
+        "description_es": "Listado alfabético de personas nacidas, bautizadas, casadas o fallecidas en Aguadilla, recopilado de registros eclesiásticos, civiles y otras fuentes."
+      },
+      {
+        "title": "Colección Genealógica Reichard",
+        "url": "https://archivoaguadilla.org/2025/06/coleccion-genealogica-reichard-ahora-disponible-en-el-archivo-digital-de-aguadilla/",
+        "type": "Genealogy Research",
+        "description": "Family files of three Reichard researchers, arranged by surname, covering Aguadilla and other western and northern towns. Published in installments, beginning with surnames A to C in June 2025.",
+        "description_es": "Expedientes familiares de tres investigadores Reichard, organizados por apellido, sobre Aguadilla y otros pueblos del oeste y norte. Se publica por entregas, a partir de los apellidos de la A a la C en junio de 2025."
+      },
+      {
+        "title": "Colección de Documentos Herman Reichard Esteves",
+        "url": "https://archivoaguadilla.org/2022/11/coleccion-de-documentos-herman-reichard-esteves/",
+        "type": "Archival Collection",
+        "description": "Papers of Aguadilla historian Herman Reichard Esteves, with a biography and a list of his publications.",
+        "description_es": "Documentos del historiador aguadillano Herman Reichard Esteves, con una biografía y una lista de sus publicaciones."
+      },
+      {
+        "title": "Documentación de Aguadilla en el Centro Geográfico del Ejército (España)",
+        "url": "https://archivoaguadilla.org/2022/04/documentacion-de-aguadilla-en-el-archivo-cartografico-y-de-estudios-geograficos-del-centro-geografico-del-ejercito/",
+        "type": "Archival Collection",
+        "description": "Documents about Aguadilla from the Spanish army's cartographic and geographic archive.",
+        "description_es": "Documentos sobre Aguadilla del archivo cartográfico y de estudios geográficos del ejército español."
+      },
+      {
+        "title": "Álbum de Recortes de Periódicos de Ramón Añeses, 1929-",
+        "url": "https://archivoaguadilla.org/2023/07/album-de-recortes-de-periodicos-de-ramon-aneses-1929/",
+        "type": "Archival Collection",
+        "description": "Newspaper clippings, magazines, and documents that belonged to former Aguadilla mayor Ramón Añeses.",
+        "description_es": "Recortes de periódicos, revistas y documentos que pertenecieron al exalcalde de Aguadilla Ramón Añeses."
+      },
+      {
         "title": "Church Transcriptions for Aguadilla — Hijos de Coamo",
         "url": "https://hijosdecoamopr.com/church-transcriptions-for-aguadilla-puerto-rico/",
         "type": "Church Transcriptions",
@@ -425,12 +474,13 @@
         "description_es": "Un estudio de los ataques y asaltos militares al puerto de Aguadilla entre 1779 y 1825."
       },
       {
-        "title": "Notas para su Historia: Aguadilla (OECH)",
-        "author": "Oficina Estatal de Conservación Histórica / Gobierno de Puerto Rico",
+        "title": "Aguadilla (La Villa del Ojo de Agua): Notas para su Historia",
+        "author": "Rafael Rivera Cabán",
         "url": "https://docs.pr.gov/files/OECH/Publicaciones%20y%20Recursos/Libros%20Notas%20para%20su%20Historia/Notas%20para%20su%20Historia%20Aguadilla.pdf",
-        "type": "Government History (PDF)",
-        "description": "A historical reference PDF with notes on Aguadilla's past, useful as a concise background source for local history research.",
-        "description_es": "Un PDF de referencia histórica con notas sobre el pasado de Aguadilla, útil como fuente de antecedentes concisa para la investigación de la historia local."
+        "type": "Book (PDF)",
+        "description": "A local history of Aguadilla published in San Juan in 1985. Free scanned PDF hosted by the Oficina Estatal de Conservación Histórica (OECH); the text is not searchable.",
+        "description_es": "Una historia local de Aguadilla publicada en San Juan en 1985. PDF escaneado gratuito, alojado por la Oficina Estatal de Conservación Histórica (OECH); no permite buscar en el texto.",
+        "year": 1985
       },
       {
         "title": "UPRAG Colección Aguadillana",
@@ -455,6 +505,22 @@
         "type": "Genealogy Blog",
         "description": "Genealogical research posts about Aguadilla families by Puerto Rican researcher César A. Zapata Lozada on the Genus Meridiem blog. Useful for family connections, archival discoveries, and local research leads.",
         "description_es": "Publicaciones de investigación genealógica sobre familias de Aguadilla por el investigador puertorriqueño César A. Zapata Lozada en el blog Genus Meridiem. Útil para conexiones familiares, hallazgos de archivo y pistas de investigación local."
+      },
+      {
+        "title": "Aguadilla 1827",
+        "author": "Haydée E. Reichard",
+        "url": "https://archivoaguadilla.org/2025/06/aguadilla-1827-una-mirada-al-pasado-desde-la-pluma-de-haydee-reichard/",
+        "type": "Essay",
+        "description": "An essay on the town's households, housing, occupations, and surnames, based on the 1827 general population return.",
+        "description_es": "Un ensayo sobre las familias, viviendas, oficios y apellidos del pueblo, basado en el estado general de población de 1827."
+      },
+      {
+        "title": "Personajes de la Aguada en la Fundación de Aguadilla",
+        "author": "Adolfo Pérez Comas",
+        "url": "https://archivoaguadilla.org/2025/06/personajes-de-la-aguada-y-la-fundacion-de-aguadilladatos-breves-y-documentos-originales-adolfo-perez-comas/",
+        "type": "Essay",
+        "description": "An essay on the people who took part in Aguadilla's founding, drawing on eighteenth-century parish and official records.",
+        "description_es": "Un ensayo sobre las personas que participaron en la fundación de Aguadilla, a partir de actas parroquiales y registros oficiales del siglo XVIII."
       }
     ],
     "genealogiapr_transcriptions": [
