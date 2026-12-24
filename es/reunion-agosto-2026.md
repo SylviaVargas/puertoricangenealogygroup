@@ -8,7 +8,7 @@ last_modified_at: 2026-12-24
 parent_title: Reuniones
 parent_url: /es/reuniones/
 event_name: "Reunión de Agosto 2026 — Escondido a Plena Vista"
-event_description: "Reunión mensual de genealogía puertorriqueña por Zoom con Maria Silva Rivera presentando 'Escondido a Plena Vista: Encuentra a una quinta abuela y muchas otras cosas en un lugar inesperado.'"
+event_description: "Reunión mensual de genealogía puertorriqueña por Zoom con Maria Silva Rivera presentando 'Escondido a Plena Vista: Encuentra a una quinta bisabuela y muchas otras cosas en un lugar inesperado.'"
 event_start: "2026-08-10T19:00:00-04:00"
 event_end: "2026-08-10T21:00:00-04:00"
 event_url: "https://us06web.zoom.us/meeting/register/chSyaQqxRzSxOaeXxJmM0Q"
@@ -23,7 +23,7 @@ event_status: "EventScheduled"
 
 <img src="{{ '/assets/images/meetings/2026-08-hiding-in-plain-sight-es.png' | relative_url }}" alt="Escondido a Plena Vista" class="meeting-ad-image" loading="lazy">
 
-A veces el avance está escondido a plena vista, en un registro o lugar que ya se había buscado antes. Únete a nosotros mientras Maria Silva Rivera comparte cómo encontró a una quinta abuela, junto con otros descubrimientos inesperados, al volver a mirar fuentes en un lugar inesperado. 
+A veces el avance está escondido a plena vista, en un registro o lugar que ya se había buscado antes. Únete a nosotros mientras Maria Silva Rivera comparte cómo encontró a una quinta bisabuela, junto con otros descubrimientos inesperados, al volver a mirar fuentes en un lugar inesperado. 
 
 **Maria Silva Rivera** es genealogista compañera y miembro de nuestra comunidad PRGG.
 
