@@ -300,9 +300,11 @@
         Array.prototype.forEach.call(headers, function (h) {
           h.setAttribute('aria-sort', 'none');
           h.classList.remove('sorted-asc', 'sorted-desc');
+          h.querySelector('.sort-icon').textContent = '\u2195';
         });
         th.setAttribute('aria-sort', sortAsc ? 'ascending' : 'descending');
         th.classList.add(sortAsc ? 'sorted-asc' : 'sorted-desc');
+        th.querySelector('.sort-icon').textContent = sortAsc ? '\u2191' : '\u2193';
         render();
       });
     });

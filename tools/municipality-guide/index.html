@@ -65,14 +65,14 @@ last_modified_at: 2026-03-01
   <table id="muni-table">
     <thead>
       <tr>
-        <th class="sortable" data-col="0">Municipality <span class="sort-icon" aria-hidden="true">↕</span></th>
-        <th class="sortable" data-col="1">Founded <span class="sort-icon" aria-hidden="true">↕</span></th>
+        <th class="sortable" data-col="0" aria-sort="none">Municipality <span class="sort-icon" aria-hidden="true">↕</span></th>
+        <th class="sortable" data-col="1" aria-sort="none">Founded <span class="sort-icon" aria-hidden="true">↕</span></th>
         <th>Parish</th>
-        <th class="sortable" data-col="3">Diocese <span class="sort-icon" aria-hidden="true">↕</span></th>
-        <th class="sortable" data-col="4"><abbr title="Parish Records">Par.<br>Records</abbr> <span class="sort-icon" aria-hidden="true">↕</span></th>
-        <th class="sortable" data-col="5"><abbr title="Civil Records">Civil<br>Rec.</abbr> <span class="sort-icon" aria-hidden="true">↕</span></th>
+        <th class="sortable" data-col="3" aria-sort="none">Diocese <span class="sort-icon" aria-hidden="true">↕</span></th>
+        <th class="sortable" data-col="4" aria-sort="none"><abbr title="Parish Records">Par.<br>Records</abbr> <span class="sort-icon" aria-hidden="true">↕</span></th>
+        <th class="sortable" data-col="5" aria-sort="none"><abbr title="Civil Records">Civil<br>Rec.</abbr> <span class="sort-icon" aria-hidden="true">↕</span></th>
         <th>Mother<br>Town(s)</th>
-        <th class="sortable" data-col="7">Region <span class="sort-icon" aria-hidden="true">↕</span></th>
+        <th class="sortable" data-col="7" aria-sort="none">Region <span class="sort-icon" aria-hidden="true">↕</span></th>
       </tr>
     </thead>
     <tbody>
@@ -252,8 +252,8 @@ last_modified_at: 2026-03-01
   #muni-table tr:hover td:first-child {
     background-color: var(--color-cream);
   }
-  #muni-table th.sort-asc:first-child,
-  #muni-table th.sort-desc:first-child {
+  #muni-table th.sorted-asc:first-child,
+  #muni-table th.sorted-desc:first-child {
     background-color: #14527a;
   }
   #muni-table th.sortable {
@@ -262,10 +262,16 @@ last_modified_at: 2026-03-01
   }
   #muni-table th.sortable:hover {
     background: #2a5a8c;
+    color: var(--color-white);
   }
-  #muni-table th.sort-asc,
-  #muni-table th.sort-desc {
+  #muni-table th.sorted-asc,
+  #muni-table th.sorted-desc {
     background: #14527a;
+  }
+  /* site.css colors the active icon red, which is unreadable on this dark header */
+  #muni-table th.sorted-asc .sort-icon,
+  #muni-table th.sorted-desc .sort-icon {
+    color: var(--color-white);
   }
   .sort-icon {
     opacity: 0.55;
@@ -385,10 +391,12 @@ last_modified_at: 2026-03-01
 
         // Update header classes and icons
         document.querySelectorAll('#muni-table th.sortable').forEach(function (h) {
-          h.classList.remove('sort-asc', 'sort-desc');
+          h.setAttribute('aria-sort', 'none');
+          h.classList.remove('sorted-asc', 'sorted-desc');
           h.querySelector('.sort-icon').textContent = '\u2195';
         });
-        th.classList.add(sortAsc ? 'sort-asc' : 'sort-desc');
+        th.setAttribute('aria-sort', sortAsc ? 'ascending' : 'descending');
+        th.classList.add(sortAsc ? 'sorted-asc' : 'sorted-desc');
         th.querySelector('.sort-icon').textContent = sortAsc ? '\u2191' : '\u2193';
 
         // Sort all rows (including hidden ones so search + sort compose correctly)
