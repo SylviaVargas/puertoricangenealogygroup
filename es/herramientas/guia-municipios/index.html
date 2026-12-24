@@ -183,7 +183,7 @@ last_modified_at: 2026-03-01
     -webkit-overflow-scrolling: touch;
   }
   #muni-table {
-    min-width: 870px;
+    min-width: 920px;
     width: 100%;
     font-size: 0.875rem;
     table-layout: fixed;
@@ -211,8 +211,9 @@ last_modified_at: 2026-03-01
     overflow-wrap: break-word;
   }
   /* Reg. Parroquiales and Reg. Civiles numeric columns */
+  /* "Parroquiales" needs more room than the English "Records" */
   #muni-table th:nth-child(5),
-  #muni-table td:nth-child(5),
+  #muni-table td:nth-child(5) { width: 112px; }
   #muni-table th:nth-child(6),
   #muni-table td:nth-child(6) { width: 68px; }
   /* Pueblo(s) Madre column — constrain width so multiple towns wrap */
@@ -325,7 +326,7 @@ last_modified_at: 2026-03-01
   }
 
   @media (max-width: 768px) {
-    #muni-table { font-size: 0.82rem; min-width: 750px; }
+    #muni-table { font-size: 0.82rem; min-width: 820px; }
     #muni-search { width: 100%; }
     .muni-toolbar { flex-direction: column; align-items: flex-start; }
   }
