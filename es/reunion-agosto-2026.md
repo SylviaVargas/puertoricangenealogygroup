@@ -4,7 +4,7 @@ title: Reunión de Agosto 2026
 lang: es
 permalink: /es/reunion-agosto-2026/
 ref: meeting-august-2026
-last_modified_at: 2026-06-29
+last_modified_at: 2026-12-24
 parent_title: Reuniones
 parent_url: /es/reuniones/
 event_name: "Reunión de Agosto 2026 — Escondido a Plena Vista"
@@ -25,9 +25,8 @@ event_status: "EventScheduled"
 
 A veces el avance está escondido a plena vista, en un registro o lugar que ya se había buscado antes. Únete a nosotros mientras Maria Silva Rivera comparte cómo encontró a una quinta abuela, junto con otros descubrimientos inesperados, al volver a mirar fuentes en un lugar inesperado. 
 
-### Presentación Especial
+**Maria Silva Rivera** es genealogista compañera y miembro de nuestra comunidad PRGG.
 
-**Maria Silva Rivera** es genealogista compañera y miembro de nuestra comunidad PRGG. 
 ---
 
 ### Fecha y Hora

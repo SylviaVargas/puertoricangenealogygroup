@@ -6,7 +6,7 @@ difficulty: beginner
 lang: es
 permalink: /es/guias-investigacion/registros-esclavos-modulo-1/
 ref: slave-records-module-1
-last_modified_at: 2026-02-27
+last_modified_at: 2026-12-24
 ---
 
 *Parte del curso [Investigando a Antepasados Esclavizados en Puerto Rico](/es/guias-investigacion/registros-esclavos/).*
@@ -48,7 +48,7 @@ Cada entrada en el registro de 1872 típicamente incluye:
 | Estado civil | Estado civil | Soltero/a, casado/a, viudo/a |
 | Ocupación | Oficio | Oficio o labor |
 | Edad | Edad | Edad al momento del registro |
-| Descripción física | Descripcion | Tez, estatura, características distintivas |
+| Descripción física | Descripción | Tez, estatura, características distintivas |
 | Nombre del amo | Amo / Ama | Nombre del esclavizador |
 
 No todas las entradas contienen todos los campos. Las entradas varían según el empadronador y el municipio.

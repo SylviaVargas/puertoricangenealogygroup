@@ -6,7 +6,7 @@ difficulty: beginner
 lang: en
 permalink: /research-guides/slave-records-module-3/
 ref: slave-records-module-3
-last_modified_at: 2026-02-27
+last_modified_at: 2026-12-24
 ---
 
 *Part of the [Researching Enslaved Ancestors in Puerto Rico](/research-guides/slave-records/) course.*
@@ -66,7 +66,7 @@ The Registry Extraction Form (Worksheet WS-01, included with this course) provid
 | Marital status (Estado) | S (soltero/a), C (casado/a), V (viudo/a) |
 | Occupation (Oficio) | Exact word used |
 | Age (Edad) | As recorded |
-| Description (Descripcion) | Physical details noted |
+| Description (Descripción) | Physical details noted |
 | Owner (Amo/Ama) | Full name of enslaver |
 | Film / Image | FamilySearch reference |
 

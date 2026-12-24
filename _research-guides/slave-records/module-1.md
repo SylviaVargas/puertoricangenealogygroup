@@ -6,7 +6,7 @@ difficulty: beginner
 lang: en
 permalink: /research-guides/slave-records-module-1/
 ref: slave-records-module-1
-last_modified_at: 2026-02-27
+last_modified_at: 2026-12-24
 ---
 
 *Part of the [Researching Enslaved Ancestors in Puerto Rico](/research-guides/slave-records/) course.*
@@ -48,7 +48,7 @@ Each entry in the 1872 registry typically includes:
 | Marital status | Estado civil | Soltero/a (single), casado/a (married), viudo/a (widowed) |
 | Occupation | Oficio | Trade or labor |
 | Age | Edad | Age at time of registration |
-| Physical description | Descripcion | Complexion, height, distinguishing features |
+| Physical description | Descripción | Complexion, height, distinguishing features |
 | Owner's name | Amo / Ama | Name of the enslaver |
 
 Not every entry contains all fields. Entries vary by enumerator and municipality.

@@ -4,7 +4,7 @@ title: Reunión de Julio 2026
 lang: es
 permalink: /es/reunion-julio-2026/
 ref: meeting-july-2026
-last_modified_at: 2026-06-29
+last_modified_at: 2026-12-24
 parent_title: Reuniones
 parent_url: /es/reuniones/
 event_name: "Reunión de Julio 2026 — España, los Puertorriqueños y la Revolución Americana"
@@ -28,8 +28,6 @@ event_status: "EventScheduled"
 <img src="{{ '/assets/images/meetings/2026-07-puerto-ricans-american-revolution-es.png' | relative_url }}" alt="España, los Puertorriqueños y la Revolución Americana" class="meeting-ad-image" loading="lazy">
 
 La participación de España en la Revolución Americana, y el lugar de Puerto Rico dentro del imperio colonial español de esa época, es una parte de la historia que no siempre se incluye en los relatos estándar de la guerra. Únete a nosotros mientras Joe Maldonado explora estas conexiones. 
-
-### Presentación Especial
 
 **Joe Maldonado** es un genealogista compañero y miembro de larga data de nuestra comunidad PRGG. 
 
