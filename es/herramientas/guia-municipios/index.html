@@ -93,7 +93,7 @@ last_modified_at: 2026-03-01
         <td>{% if m.diocese.url and m.diocese.url != "" %}<a href="{{ m.diocese.url }}" title="{{ m.diocese.name_es }}" target="_blank" rel="noopener noreferrer">{{ m.diocese.short_name }}</a>{% else %}{{ m.diocese.short_name }}{% endif %}</td>
         <td>{{ m.parish.records_start }}</td>
         <td>{{ m.civil_registry_start }}</td>
-        <td>{{ m.mother_town | join: ", " }}</td>
+        <td>{{ m.mother_town | join: ", " | replace: "Original Settlement", "Asentamiento original" }}</td>
         <td>{{ site.data.pr_regions[m.region].es | default: m.region }}</td>
       </tr>
       {% endfor %}
@@ -224,7 +224,7 @@ last_modified_at: 2026-03-01
   }
   /* Región column */
   #muni-table th:nth-child(8),
-  #muni-table td:nth-child(8) { width: 85px; white-space: nowrap; }
+  #muni-table td:nth-child(8) { width: 85px; }
 
   /* Tighter cell padding for 8-column layout */
   #muni-table th,
