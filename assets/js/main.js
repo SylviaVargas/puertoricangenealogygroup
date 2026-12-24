@@ -72,7 +72,15 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }
 
-    // Simple case-insensitive multi-term search
+    // Lowercase and drop accents, so "rincon" finds "Rincón". Accented letters
+    // become one plain letter each, which keeps positions the same for snippets.
+    function foldText(s) {
+      return String(s || '').normalize('NFC').toLowerCase()
+        .normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    }
+
+    // Multi-term search, ignoring case and accents. Title matches come first,
+    // because only the first six results are shown.
     function performSearch(query) {
       if (!query || query.length < 2 || !searchIndex) {
         searchResults.innerHTML = '';
@@ -80,16 +88,22 @@ document.addEventListener('DOMContentLoaded', function() {
         return;
       }
 
-      var terms = query.toLowerCase().split(/\s+/).filter(function(t) {
+      var terms = foldText(query).split(/\s+/).filter(function(t) {
         return t.length > 1;
       });
 
       var results = searchIndex.filter(function(item) {
-        var searchable = (item.title + ' ' + item.content).toLowerCase();
+        var searchable = foldText(item.title + ' ' + item.content);
         return terms.every(function(term) {
           return searchable.indexOf(term) !== -1;
         });
       });
+
+      function titleHits(item) {
+        var title = foldText(item.title);
+        return terms.filter(function(term) { return title.indexOf(term) !== -1; }).length;
+      }
+      results.sort(function(a, b) { return titleHits(b) - titleHits(a); });
 
       displayResults(results, query);
     }
@@ -120,8 +134,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Create a text snippet around the first match
     function createSnippet(content, query) {
-      var lower = content.toLowerCase();
-      var terms = query.toLowerCase().split(/\s+/);
+      var lower = foldText(content);
+      var terms = foldText(query).split(/\s+/);
       var pos = lower.indexOf(terms[0]);
 
       if (pos === -1) {

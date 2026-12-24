@@ -5,7 +5,7 @@ description: "Browse 729 unindexed image groups created by the Gobierno de Puert
 lang: en
 permalink: /tools/padrones/
 ref: padrones-tool
-last_modified_at: 2026-08-17
+last_modified_at: 2026-12-24
 parent_title: Tools
 parent_url: /tools/
 ---
@@ -90,13 +90,17 @@ parent_url: /tools/
 <li><a href="https://www.familysearch.org/en/records/images/search-results?creator=Gobierno%20de%20Puerto%20Rico&recordTypeIds=126864&pageSize=100" target="_blank" rel="noopener noreferrer"><em>Enslavement Records</em></a></li>
 </ul>
 
+<p>Looking for a teacher? The same creator also holds personnel files for teachers, 1905 to 1951. They are listed separately in <a href="/resources/teacher-personnel-files/">Puerto Rico Teacher Personnel Files</a>.</p>
+
 <p class="pad-freshness">This index is a snapshot, not a live feed. FamilySearch adds image groups continuously, so if a search on their site returns something this table does not list, the record exists and our snapshot is simply older. Please <a href="/contact/">let us know</a> so we can refresh it.</p>
 
-<p class="page-last-updated">Page last updated: August 17, 2026</p>
+<p class="page-last-updated">Page last updated: December 24, 2026</p>
 
 <script>
 const PAD_LANG = 'en';
-const PAD_DATA = {{ site.data['fs-image-groups'] | jsonify }};
+// The records are fetched, not inlined, to keep this page small. The JSON is
+// generated from _data/fs-image-groups.json by assets/data/padrones.json.
+const PAD_DATA_URL = "{{ '/assets/data/padrones.json' | relative_url }}?v={{ site.time | date: '%s' }}";
 const PAD_TYPES = {{ site.data.fs_record_types | jsonify }};
 const PAD_REGIONS = {{ site.data.pr_regions | jsonify }};
 // Region lives on the municipality, not on the image group, so it is joined
@@ -104,4 +108,4 @@ const PAD_REGIONS = {{ site.data.pr_regions | jsonify }};
 // the normalizer rewrites on every harvest.
 const PAD_MUNI_REGIONS = { {% for m in site.data['pr-municipalities'] %}{{ m.id | jsonify }}: {{ m.region | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %} };
 </script>
-<script src="{{ '/assets/js/padrones.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/padrones.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

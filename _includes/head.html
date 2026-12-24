@@ -23,14 +23,17 @@
   <!-- Language -->
   <html lang="{{ page.lang | default: site.default_lang }}">
 
-  <!-- Alternate language links for SEO -->
-  {% if page.lang == 'es' %}
-  <link rel="alternate" hreflang="en" href="{{ site.url }}{{ site.baseurl }}{{ page.url | replace: '/es/', '/' }}">
-  <link rel="alternate" hreflang="es" href="{{ site.url }}{{ site.baseurl }}{{ page.url }}">
-  {% else %}
-  <link rel="alternate" hreflang="en" href="{{ site.url }}{{ site.baseurl }}{{ page.url }}">
-  <link rel="alternate" hreflang="es" href="{{ site.url }}{{ site.baseurl }}/es{{ page.url }}">
-  {% endif %}
+  <!-- Alternate language links for SEO. The other-language page is found by its
+       shared ref, because EN and ES addresses are translated and cannot be
+       derived from each other. Pages with no counterpart get no links. -->
+  {%- if page.ref -%}
+    {%- if page.lang == 'es' -%}{%- assign other_lang = 'en' -%}{%- else -%}{%- assign other_lang = 'es' -%}{%- endif -%}
+    {%- assign counterpart = site.pages | concat: site.documents | where: "ref", page.ref | where: "lang", other_lang | first -%}
+    {%- if counterpart %}
+  <link rel="alternate" hreflang="{{ page.lang | default: 'en' }}" href="{{ site.url }}{{ site.baseurl }}{{ page.url }}">
+  <link rel="alternate" hreflang="{{ other_lang }}" href="{{ site.url }}{{ site.baseurl }}{{ counterpart.url }}">
+    {%- endif -%}
+  {%- endif %}
 
   <!-- Favicons -->
   <link rel="icon" href="{{ '/assets/images/favicon.ico' | relative_url }}" sizes="any">

@@ -1,0 +1,8 @@
+---
+layout: null
+---
+{%- comment -%}
+Teacher personnel files (school-personnel) stay in _data/fs-image-groups.json
+for their own page. They are not padrones, so the Padrones Browser skips them.
+{%- endcomment -%}
+{{ site.data['fs-image-groups'] | where_exp: "row", "row.record_type != 'school-personnel'" | jsonify }}

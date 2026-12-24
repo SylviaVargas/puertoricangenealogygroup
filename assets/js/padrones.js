@@ -3,11 +3,15 @@
  * Search, filter, and sort for the Padrones Browser.
  *
  * Expects these to be defined inline by the page before this file loads:
- *   PAD_DATA          array  from _data/fs-image-groups.json
+ *   PAD_DATA_URL      string URL of /assets/data/padrones.json, fetched below
  *   PAD_TYPES         object from _data/fs_record_types.yml (slug -> labels)
  *   PAD_REGIONS       object from _data/pr_regions.yml (region -> labels)
  *   PAD_MUNI_REGIONS  object muni_id -> region, joined from _data/pr-municipalities.json
  *   PAD_LANG          'en' | 'es'
+ *
+ * The records come from assets/data/padrones.json, a template that Jekyll fills
+ * from _data/fs-image-groups.json on every build, minus the teacher personnel
+ * files, which are not padrones. Nothing to copy by hand.
  *
  * Region is joined at build time rather than stored in fs-image-groups.json,
  * because region belongs to the municipality, not to the image group. A copy in
@@ -27,6 +31,8 @@
       },
       noResults: 'No image groups match your filters.',
       noData: 'The image-group index has not been built yet. Run the harvest script in prgg-admin, then rebuild the site.',
+      loading: 'Loading image groups...',
+      loadError: 'The image-group list could not be loaded. Check your connection and reload the page.',
       allMunis: 'All municipalities',
       allRegions: 'All regions',
       allTypes: 'All record types',
@@ -48,6 +54,8 @@
       },
       noResults: 'Ningún grupo de imágenes coincide con sus filtros.',
       noData: 'El índice de grupos de imágenes aún no se ha construido. Ejecute el script de recolección en prgg-admin y reconstruya el sitio.',
+      loading: 'Cargando los grupos de imágenes...',
+      loadError: 'No se pudo cargar la lista de grupos de imágenes. Verifique su conexión y vuelva a cargar la página.',
       allMunis: 'Todos los municipios',
       allRegions: 'Todas las regiones',
       allTypes: 'Todos los tipos de registro',
@@ -67,7 +75,7 @@
 
   var lang = (typeof PAD_LANG !== 'undefined' && PAD_LANG === 'es') ? 'es' : 'en';
   var L = LABELS[lang];
-  var data = (typeof PAD_DATA !== 'undefined' && PAD_DATA) ? PAD_DATA : [];
+  var data = []; // filled by start() once the JSON arrives
   var types = (typeof PAD_TYPES !== 'undefined' && PAD_TYPES) ? PAD_TYPES : {};
   var regions = (typeof PAD_REGIONS !== 'undefined' && PAD_REGIONS) ? PAD_REGIONS : {};
   var muniRegions = (typeof PAD_MUNI_REGIONS !== 'undefined' && PAD_MUNI_REGIONS)
@@ -126,16 +134,18 @@
   if (!tbody) return;
 
   // --- Preprocess ---
-  data.forEach(function (row) {
-    row._muniName = row.muni_name || '';
-    row._typeLabel = typeLabel(row.record_type);
-    // Island-wide rows have no municipality, so they have no region either.
-    row._region = row.muni_id ? (muniRegions[row.muni_id] || '') : '';
-    row._regionLabel = regionLabel(row._region);
-    row._search = fold([
-      row.title, row.muni_name, row.place, row.caja, row._typeLabel, row._regionLabel
-    ].join(' '));
-  });
+  function preprocess() {
+    data.forEach(function (row) {
+      row._muniName = row.muni_name || '';
+      row._typeLabel = typeLabel(row.record_type);
+      // Island-wide rows have no municipality, so they have no region either.
+      row._region = row.muni_id ? (muniRegions[row.muni_id] || '') : '';
+      row._regionLabel = regionLabel(row._region);
+      row._search = fold([
+        row.title, row.muni_name, row.place, row.caja, row._typeLabel, row._regionLabel
+      ].join(' '));
+    });
+  }
 
   // --- Populate the selects from the data itself ---
 
@@ -208,7 +218,7 @@
   }
 
   // --- Filtering ---
-  var filtered = data.slice();
+  var filtered = [];
 
   function applyFilters() {
     var q = searchEl ? fold(searchEl.value.trim()) : '';
@@ -363,35 +373,12 @@
     }
   }
 
-  // --- Wire up ---
-  populateSelects();
-  bindSorting();
-
-  [searchEl, muniEl, typeEl, yearFromEl, yearToEl].forEach(function (el) {
-    if (!el) return;
-    el.addEventListener('input', applyFilters);
-    el.addEventListener('change', applyFilters);
-  });
-
-  // Region gets its own handler because it also rebuilds the town list.
-  if (regionEl) {
-    regionEl.addEventListener('change', function () {
-      populateMunis(regionEl.value);
-      applyFilters();
-    });
-  }
-
-  if (resetEl) {
-    resetEl.addEventListener('click', function () {
-      if (searchEl) searchEl.value = '';
-      if (regionEl) regionEl.value = '';
-      if (muniEl) muniEl.value = '';
-      populateMunis('');
-      if (typeEl) typeEl.value = '';
-      if (yearFromEl) yearFromEl.value = '';
-      if (yearToEl) yearToEl.value = '';
-      applyFilters();
-    });
+  function showMessage(text) {
+    if (emptyEl) {
+      emptyEl.textContent = text;
+      emptyEl.hidden = false;
+    }
+    if (table) table.hidden = true;
   }
 
   // Deep links get typed by hand and pasted out of emails, so tolerate case,
@@ -413,19 +400,67 @@
     return false;
   }
 
-  // Deep link support:
-  //   /tools/padrones/?muni=Arecibo    (also arecibo, ARECIBO, rio_grande)
-  //   /tools/padrones/?region=Northwest (also noroeste on the Spanish page)
-  //   /tools/padrones/?type=padron-jornaleros
-  (function readQuery() {
-    var params = new URLSearchParams(window.location.search);
-    // Region first: it rebuilds the town list that ?muni= is resolved against.
-    if (resolveSelect(regionEl, params.get('region'))) {
-      populateMunis(regionEl.value);
-    }
-    resolveSelect(muniEl, params.get('muni'));
-    resolveSelect(typeEl, params.get('type'));
-  })();
+  // --- Wire up, once the records have arrived ---
+  function start(rows) {
+    data = rows;
+    preprocess();
+    populateSelects();
+    bindSorting();
 
-  applyFilters();
+    [searchEl, muniEl, typeEl, yearFromEl, yearToEl].forEach(function (el) {
+      if (!el) return;
+      el.addEventListener('input', applyFilters);
+      el.addEventListener('change', applyFilters);
+    });
+
+    // Region gets its own handler because it also rebuilds the town list.
+    if (regionEl) {
+      regionEl.addEventListener('change', function () {
+        populateMunis(regionEl.value);
+        applyFilters();
+      });
+    }
+
+    if (resetEl) {
+      resetEl.addEventListener('click', function () {
+        if (searchEl) searchEl.value = '';
+        if (regionEl) regionEl.value = '';
+        if (muniEl) muniEl.value = '';
+        populateMunis('');
+        if (typeEl) typeEl.value = '';
+        if (yearFromEl) yearFromEl.value = '';
+        if (yearToEl) yearToEl.value = '';
+        applyFilters();
+      });
+    }
+
+    // Deep link support:
+    //   /tools/padrones/?muni=Arecibo    (also arecibo, ARECIBO, rio_grande)
+    //   /tools/padrones/?region=Northwest (also noroeste on the Spanish page)
+    //   /tools/padrones/?type=padron-jornaleros
+    (function readQuery() {
+      var params = new URLSearchParams(window.location.search);
+      // Region first: it rebuilds the town list that ?muni= is resolved against.
+      if (resolveSelect(regionEl, params.get('region'))) {
+        populateMunis(regionEl.value);
+      }
+      resolveSelect(muniEl, params.get('muni'));
+      resolveSelect(typeEl, params.get('type'));
+    })();
+
+    applyFilters();
+  }
+
+  showMessage(L.loading);
+
+  fetch(PAD_DATA_URL)
+    .then(function (response) {
+      if (!response.ok) throw new Error('HTTP ' + response.status);
+      return response.json();
+    })
+    .then(start)
+    .catch(function (err) {
+      console.error('Padrones data failed to load:', err);
+      showMessage(L.loadError);
+    });
 })();

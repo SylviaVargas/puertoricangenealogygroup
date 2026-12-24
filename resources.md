@@ -4,7 +4,7 @@ title: Resources
 lang: en
 permalink: /resources/
 ref: resources
-last_modified_at: 2026-05-26
+last_modified_at: 2026-12-24
 ---
 
 ## Puerto Rican Genealogy Resources
@@ -369,6 +369,21 @@ A curated collection of archives, databases, and tools for researching Puerto Ri
 </details>
 <div class="card-footer">
 <a href="/tools/padrones/" class="card-link">Open the Browser &#8594;</a>
+<a href="{{ '/contact/' | relative_url }}" class="card-report">Report broken link</a>
+</div>
+</div>
+
+<div class="card resource-card" data-category="digital">
+<div class="card-lang">&#127482;&#127480; &#127477;&#127479;</div>
+<span class="badge badge-external">Digital Collection</span> <span class="badge badge-free">Free</span>
+<div class="card-title">Teacher Personnel Files, 1905–1951</div>
+<div class="card-desc">Surname-letter index to 171 FamilySearch image groups of files of inactive Puerto Rico teachers (Expedientes de Maestros Inactivos).</div>
+<details class="card-more">
+<summary>More details</summary>
+<p>These files are not name-indexed, so a FamilySearch name search will not find them. Pick the first letter of the surname and go straight to the right boxes. A free FamilySearch account is required to view the images.</p>
+</details>
+<div class="card-footer">
+<a href="/resources/teacher-personnel-files/" class="card-link">Find a Teacher &#8594;</a>
 <a href="{{ '/contact/' | relative_url }}" class="card-report">Report broken link</a>
 </div>
 </div>

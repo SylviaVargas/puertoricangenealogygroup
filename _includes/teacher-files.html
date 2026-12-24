@@ -1,0 +1,34 @@
+{%- comment -%}
+Surname-letter index of the teacher personnel files (school-personnel records in
+_data/fs-image-groups.json). Used by the EN and ES teacher files pages.
+Box numbers are stored as text, so the 1 to 300 loop puts them in number order.
+A box marked with two letters, such as "C/D", is listed under both.
+{%- endcomment -%}
+{%- assign teachers = site.data['fs-image-groups'] | where: "record_type", "school-personnel" -%}
+{%- assign letters = "A,B,C,D,E,F,G,H,I,J,K,L,M,N,Ñ,O,P,Q,R,S,T,U,V,W,X,Y,Z" | split: "," -%}
+{%- assign ordered = "" | split: "" -%}
+{%- for n in (1..300) -%}
+  {%- assign key = n | append: "" -%}
+  {%- assign boxes = teachers | where: "caja", key -%}
+  {%- for b in boxes -%}{%- assign ordered = ordered | push: b -%}{%- endfor -%}
+{%- endfor -%}
+{%- capture jump -%}{%- endcapture -%}
+{%- capture groups -%}
+{%- for letter in letters -%}
+  {%- capture items -%}
+  {%- for b in ordered -%}
+    {%- assign label = b.volume | split: "etra " | last | strip -%}
+    {%- assign box_letters = label | split: "/" -%}
+    {%- if box_letters contains letter -%}
+<li><a href="{{ b.url }}" target="_blank" rel="noopener noreferrer"><em>Caja {{ b.caja }}</em></a>{% if box_letters.size > 1 %} ({{ label }}){% endif %} <span class="teacher-images">{{ b.image_count }} {% if page.lang == 'es' %}imágenes{% else %}images{% endif %}</span></li>
+    {%- endif -%}
+  {%- endfor -%}
+  {%- endcapture -%}
+  {%- if items != "" -%}
+    {%- capture jump -%}{{ jump }}<a href="#letter-{{ letter | downcase }}">{{ letter }}</a> {% endcapture -%}
+<section class="teacher-letter" id="letter-{{ letter | downcase }}"><h3>{{ letter }}</h3><ul>{{ items }}</ul></section>
+  {%- endif -%}
+{%- endfor -%}
+{%- endcapture -%}
+<nav class="teacher-jump" aria-label="{% if page.lang == 'es' %}Ir a la letra del apellido{% else %}Jump to surname letter{% endif %}">{{ jump }}</nav>
+<div class="teacher-index">{{ groups }}</div>

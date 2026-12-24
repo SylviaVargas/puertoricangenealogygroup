@@ -12,9 +12,16 @@
 #
 # Maintenance: add new entries at the top. Move old featured to non-featured.
 # To archive: move entries older than ~12 months to _data/news_archive_YYYY.yml
-- date: 2026-12-22
+- date: 2026-12-24
   category: features
   featured: true
+  title: "New: Teacher Personnel Files, 1905–1951"
+  body: "Was there a teacher in your family? A new page lists 171 FamilySearch image groups of Puerto Rico teacher files by surname letter. They have no name index, so a regular FamilySearch search will not find them."
+  link: /resources/teacher-personnel-files/
+
+- date: 2026-12-22
+  category: features
+  featured: false
   title: "Aguadilla Page: Nine New Archive Resources"
   body: "The Aguadilla municipality page now links to nine more items from the Archivo Digital de Aguadilla, including the parish's first marriage book, the Reichard family genealogies, and an essay on the town's households in 1827."
   link: /tools/municipality-guide/aguadilla/

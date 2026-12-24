@@ -4,7 +4,7 @@ title: Recursos
 lang: es
 permalink: /es/recursos/
 ref: resources
-last_modified_at: 2026-05-26
+last_modified_at: 2026-12-24
 ---
 
 ## Recursos de Genealog&#237;a Puertorrique&#241;a
@@ -369,6 +369,21 @@ Una colecci&#243;n curada de archivos, bases de datos y herramientas para invest
 </details>
 <div class="card-footer">
 <a href="/es/herramientas/padrones/" class="card-link">Abrir el Explorador &#8594;</a>
+<a href="{{ '/es/contacto/' | relative_url }}" class="card-report">Reportar enlace roto</a>
+</div>
+</div>
+
+<div class="card resource-card" data-category="digital">
+<div class="card-lang">&#127482;&#127480; &#127477;&#127479;</div>
+<span class="badge badge-external">Colección Digital</span> <span class="badge badge-free">Gratis</span>
+<div class="card-title">Expedientes de Maestros, 1905–1951</div>
+<div class="card-desc">Índice por letra del apellido de 171 grupos de imágenes de FamilySearch con expedientes de maestros inactivos de Puerto Rico.</div>
+<details class="card-more">
+<summary>Más detalles</summary>
+<p>Estos expedientes no tienen índice de nombres, así que una búsqueda por nombre en FamilySearch no los encontrará. Elija la primera letra del apellido y vaya directamente a las cajas correspondientes. Se necesita una cuenta gratuita de FamilySearch para ver las imágenes.</p>
+</details>
+<div class="card-footer">
+<a href="/es/recursos/expedientes-de-maestros/" class="card-link">Buscar un Maestro &#8594;</a>
 <a href="{{ '/es/contacto/' | relative_url }}" class="card-report">Reportar enlace roto</a>
 </div>
 </div>

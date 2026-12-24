@@ -13,9 +13,16 @@
 # Mantenimiento: agregar entradas nuevas al inicio. Cambiar featured anterior a false.
 # Para archivar: mover entradas con más de ~12 meses a _data/news_es_archive_YYYY.yml
 
-- date: 2026-12-22
+- date: 2026-12-24
   category: funciones
   featured: true
+  title: "Nuevo: Expedientes de Maestros, 1905–1951"
+  body: "¿Hubo un maestro o una maestra en su familia? Una página nueva organiza por letra del apellido 171 grupos de imágenes de FamilySearch con expedientes de maestros de Puerto Rico. No tienen índice de nombres, así que una búsqueda normal en FamilySearch no los encuentra."
+  link: /es/recursos/expedientes-de-maestros/
+
+- date: 2026-12-22
+  category: funciones
+  featured: false
   title: "Página de Aguadilla: Nueve Recursos de Archivo Nuevos"
   body: "La página del municipio de Aguadilla ahora enlaza nueve documentos más del Archivo Digital de Aguadilla, entre ellos el primer libro de matrimonios de la parroquia, las genealogías de la familia Reichard y un ensayo sobre las familias del pueblo en 1827."
   link: /es/guia-municipios/aguadilla/

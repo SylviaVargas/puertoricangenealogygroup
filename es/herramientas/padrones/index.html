@@ -5,7 +5,7 @@ description: "Explore 729 grupos de imágenes sin indexar creados por el Gobiern
 lang: es
 permalink: /es/herramientas/padrones/
 ref: padrones-tool
-last_modified_at: 2026-08-17
+last_modified_at: 2026-12-24
 parent_title: Herramientas
 parent_url: /es/herramientas/
 ---
@@ -90,13 +90,17 @@ parent_url: /es/herramientas/
 <li><a href="https://www.familysearch.org/en/records/images/search-results?creator=Gobierno%20de%20Puerto%20Rico&recordTypeIds=126864&pageSize=100" target="_blank" rel="noopener noreferrer"><em>Registros de esclavitud</em></a></li>
 </ul>
 
+<p>¿Busca a un maestro o una maestra? El mismo creador incluye también expedientes de maestros, de 1905 a 1951. Aparecen por separado en <a href="/es/recursos/expedientes-de-maestros/">Expedientes de Maestros de Puerto Rico</a>.</p>
+
 <p class="pad-freshness">Este índice es una instantánea, no una fuente en vivo. FamilySearch añade grupos de imágenes continuamente, así que si una búsqueda en su sitio devuelve algo que esta tabla no incluye, el registro existe y nuestra instantánea simplemente es más antigua. Por favor <a href="/es/contacto/">avísenos</a> para que podamos actualizarla.</p>
 
-<p class="page-last-updated">Página actualizada por última vez: 17 de agosto de 2026</p>
+<p class="page-last-updated">Página actualizada por última vez: 24 de diciembre de 2026</p>
 
 <script>
 const PAD_LANG = 'es';
-const PAD_DATA = {{ site.data['fs-image-groups'] | jsonify }};
+// Los registros se cargan aparte para que esta página sea liviana. El JSON se
+// genera de _data/fs-image-groups.json mediante assets/data/padrones.json.
+const PAD_DATA_URL = "{{ '/assets/data/padrones.json' | relative_url }}?v={{ site.time | date: '%s' }}";
 const PAD_TYPES = {{ site.data.fs_record_types | jsonify }};
 const PAD_REGIONS = {{ site.data.pr_regions | jsonify }};
 // La región pertenece al municipio, no al grupo de imágenes, así que se une
@@ -104,4 +108,4 @@ const PAD_REGIONS = {{ site.data.pr_regions | jsonify }};
 // que el normalizador reescribe en cada recolección.
 const PAD_MUNI_REGIONS = { {% for m in site.data['pr-municipalities'] %}{{ m.id | jsonify }}: {{ m.region | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %} };
 </script>
-<script src="{{ '/assets/js/padrones.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/padrones.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

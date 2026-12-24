@@ -3671,6 +3671,35 @@ th.sorted-desc .sort-icon { opacity: 1; color: var(--color-red); }
   padding-left: var(--spacing-sm);
 }
 
+/* ===== Teacher personnel files (/resources/teacher-personnel-files/) ===== */
+
+.teacher-jump { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-bottom: var(--spacing-md); }
+
+.teacher-jump a {
+  min-width: 2.2rem;
+  padding: 0.3rem 0.5rem;
+  text-align: center;
+  font-weight: 700;
+  border: 1px solid var(--color-navy);
+  border-radius: 4px;
+}
+
+.teacher-jump a:hover { background: var(--color-navy); color: var(--color-white); }
+
+.teacher-letter { scroll-margin-top: 1rem; }
+.teacher-letter h3 { margin: var(--spacing-md) 0 0.3rem; }
+
+.teacher-letter ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(12.5rem, 1fr));
+  gap: 0.3rem 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.teacher-images { font-size: 0.8rem; color: var(--color-gray); white-space: nowrap; }
+
 /* Padrones section on municipality detail pages */
 .muni-padrones-intro { font-size: 0.9rem; margin-bottom: var(--spacing-md); }
 
