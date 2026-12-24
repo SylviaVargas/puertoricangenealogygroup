@@ -169,6 +169,8 @@ social:
 # Exclude from build
 exclude:
   - CLAUDE.md
+  - serve.sh
+  - check-bilingual-parity.sh
   - Gemfile
   - Gemfile.lock
   - README.md
