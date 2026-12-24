@@ -6,7 +6,7 @@ difficulty: intermediate
 lang: en
 permalink: /research-guides/navigating-civil-records/
 ref: navigating-civil-records-overview
-last_modified_at: 2026-05-18
+last_modified_at: 2026-12-24
 parent_title: "Research Guides"
 parent_url: /research-guides/
 faqs:
@@ -97,7 +97,7 @@ If you are brand new to Puerto Rican genealogy, start with [Getting Started in G
 | Resource | What It Offers |
 |----------|---------------|
 | <a href="https://www.familysearch.org/en/search/collection/1682798" target="_blank" rel="noopener noreferrer"><em>FamilySearch — Puerto Rico Civil Registration, 1805–2001</em></a> | Births, marriages, and deaths for most municipalities — searchable and browsable |
-| <a href="https://www.familysearch.org/catalog/results?place=11543" target="_blank" rel="noopener noreferrer"><em>FamilySearch Catalog — Puerto Rico by Municipality</em></a> | Browse unindexed digital images organized by *pueblo* |
+| <a href="https://www.familysearch.org/en/search/catalog/results?count=20&placeId=152&q.place=Puerto%20Rico" target="_blank" rel="noopener noreferrer"><em>FamilySearch Catalog — Puerto Rico by Municipality</em></a> | Browse unindexed digital images organized by *pueblo* |
 | <a href="https://www.ancestry.com/search/collections/1227/" target="_blank" rel="noopener noreferrer"><em>Ancestry — Puerto Rico Civil Registrations, 1885–2001</em></a> | Independently indexed name search — often surfaces records FamilySearch misses |
 | <a href="https://www.familysearch.org/en/search/collection/1807092" target="_blank" rel="noopener noreferrer"><em>FamilySearch — Puerto Rico Catholic Church Records, 1645–2021</em></a> | Essential for pre-1885 research and parallel civil-era documentation |
 | <a href="https://www.vitalchek.com" target="_blank" rel="noopener noreferrer"><em>VitalChek</em></a> | The only authorized third-party processor for certified Puerto Rican vital records |

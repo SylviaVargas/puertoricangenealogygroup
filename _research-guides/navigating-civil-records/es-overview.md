@@ -6,7 +6,7 @@ difficulty: intermediate
 lang: es
 permalink: /es/guias-investigacion/navegar-registros-civiles/
 ref: navigating-civil-records-overview
-last_modified_at: 2026-05-18
+last_modified_at: 2026-12-24
 parent_title_es: "Guías de Investigación"
 parent_url_es: /es/guias-investigacion/
 faqs:
@@ -97,7 +97,7 @@ Si eres completamente nuevo en la genealogía puertorriqueña, comienza primero 
 | Recurso | Lo Que Ofrece |
 |---------|---------------|
 | <a href="https://www.familysearch.org/en/search/collection/1682798" target="_blank" rel="noopener noreferrer"><em>FamilySearch — Registro Civil de Puerto Rico, 1805–2001</em></a> | Nacimientos, matrimonios y defunciones para la mayoría de los municipios — buscable y explorable |
-| <a href="https://www.familysearch.org/catalog/results?place=11543" target="_blank" rel="noopener noreferrer"><em>Catálogo de FamilySearch — Puerto Rico por Municipio</em></a> | Explora imágenes digitales no indexadas organizadas por *pueblo* |
+| <a href="https://www.familysearch.org/en/search/catalog/results?count=20&placeId=152&q.place=Puerto%20Rico" target="_blank" rel="noopener noreferrer"><em>Catálogo de FamilySearch — Puerto Rico por Municipio</em></a> | Explora imágenes digitales no indexadas organizadas por *pueblo* |
 | <a href="https://www.ancestry.com/search/collections/1227/" target="_blank" rel="noopener noreferrer"><em>Ancestry — Registros Civiles de Puerto Rico, 1885–2001</em></a> | Búsqueda por nombre indexada de forma independiente — frecuentemente muestra registros que FamilySearch no encuentra |
 | <a href="https://www.familysearch.org/en/search/collection/1807092" target="_blank" rel="noopener noreferrer"><em>FamilySearch — Registros de la Iglesia Católica de Puerto Rico, 1645–2021</em></a> | Esencial para investigación antes de 1885 y documentación paralela de la era civil |
 | <a href="https://www.vitalchek.com" target="_blank" rel="noopener noreferrer"><em>VitalChek</em></a> | El único procesador externo autorizado para registros vitales certificados de Puerto Rico |

@@ -6,7 +6,7 @@ difficulty: intermediate
 lang: es
 permalink: /es/guias-investigacion/navegar-registros-civiles-modulo-3/
 ref: navigating-civil-records-module-3
-last_modified_at: 2026-02-25
+last_modified_at: 2026-12-24
 ---
 
 *Parte de la guía de enseñanza [Registros del Registro Civil de Puerto Rico (1885–Presente)](/es/guias-investigacion/navegar-registros-civiles/).*
@@ -41,7 +41,7 @@ El Catálogo de FamilySearch te da acceso directo a imágenes digitales organiza
 
 **Cómo explorar por municipio:**
 
-1. Ve al <a href="https://www.familysearch.org/search/catalog/results?count=20&placeId=152&query=%2Bplace%3A%22Puerto%20Rico%22" target="_blank" rel="noopener noreferrer"><em>Catálogo de FamilySearch para Puerto Rico</em></a>
+1. Ve al <a href="https://www.familysearch.org/en/search/catalog/results?count=20&placeId=152&q.place=Puerto%20Rico" target="_blank" rel="noopener noreferrer"><em>Catálogo de FamilySearch para Puerto Rico</em></a>
 2. Usa la búsqueda por **Lugar** e ingresa el nombre del municipio (por ejemplo, "Rincón")
 3. Busca entradas con un **ícono de cámara** — estas tienen imágenes digitales disponibles para ver en línea
 4. Abre el rollo y explora página por página los volúmenes de registros

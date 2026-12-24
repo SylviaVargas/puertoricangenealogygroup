@@ -6,7 +6,7 @@ difficulty: intermediate
 lang: es
 permalink: /es/guias-investigacion/navegar-registros-civiles-modulo-2/
 ref: navigating-civil-records-module-2
-last_modified_at: 2026-02-25
+last_modified_at: 2026-12-24
 ---
 
 *Parte de la guía de enseñanza [Registros del Registro Civil de Puerto Rico (1885–Presente)](/es/guias-investigacion/navegar-registros-civiles/).*
@@ -89,7 +89,7 @@ Una vez que sabes qué buscar en un registro, el siguiente reto es localizarlo. 
 
 <a href="https://www.familysearch.org/en/search/collection/1682798" target="_blank" rel="noopener noreferrer"><em>Registro Civil de Puerto Rico, 1885–2001</em></a> — La colección indexada principal. Busca por apellido, nombre, municipio y tipo de registro (nacimiento, matrimonio o defunción).
 
-<a href="https://www.familysearch.org/search/catalog/results?place=11543" target="_blank" rel="noopener noreferrer"><em>Catálogo de FamilySearch — Puerto Rico</em></a> — Úsalo cuando la búsqueda indexada no devuelva resultados. El catálogo da acceso directo a imágenes digitalizadas de registros organizadas por municipio y rango de años. Muchos registros están indexados, pero algunos años requieren navegar imagen por imagen.
+<a href="https://www.familysearch.org/en/search/catalog/results?count=20&placeId=152&q.place=Puerto%20Rico" target="_blank" rel="noopener noreferrer"><em>Catálogo de FamilySearch — Puerto Rico</em></a> — Úsalo cuando la búsqueda indexada no devuelva resultados. El catálogo da acceso directo a imágenes digitalizadas de registros organizadas por municipio y rango de años. Muchos registros están indexados, pero algunos años requieren navegar imagen por imagen.
 
 ### Ancestry.com (Suscripción)
 

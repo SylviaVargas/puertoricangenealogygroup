@@ -6,7 +6,7 @@ difficulty: intermediate
 lang: en
 permalink: /research-guides/navigating-civil-records-module-3/
 ref: navigating-civil-records-module-3
-last_modified_at: 2026-02-25
+last_modified_at: 2026-12-24
 ---
 
 *Part of the [Puerto Rico Civil Registration Records (1885–Present)](/research-guides/navigating-civil-records/) teaching guide.*
@@ -41,7 +41,7 @@ The FamilySearch Catalog gives you direct access to digital images organized by 
 
 **How to browse by municipality:**
 
-1. Go to the <a href="https://www.familysearch.org/search/catalog/results?count=20&placeId=152&query=%2Bplace%3A%22Puerto%20Rico%22" target="_blank" rel="noopener noreferrer"><em>FamilySearch Catalog for Puerto Rico</em></a>
+1. Go to the <a href="https://www.familysearch.org/en/search/catalog/results?count=20&placeId=152&q.place=Puerto%20Rico" target="_blank" rel="noopener noreferrer"><em>FamilySearch Catalog for Puerto Rico</em></a>
 2. Use the **Place** search and enter the municipality name (e.g., "Rincón")
 3. Look for entries with a **camera icon** — these have digitized images available to view online
 4. Open the film and browse page by page through the record volumes
