@@ -5,7 +5,7 @@ description: "Privacy policy for PuertoRicanGenealogy.org website."
 lang: en
 ref: privacy-policy
 permalink: /privacy-policy/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 This Privacy Policy explains what information PuertoRicanGenealogy.org website (puertoricangenealogy.org) collects, how it is used, and your choices.
@@ -63,7 +63,7 @@ The site provides email links (`mailto:`) for contacting us. Any information you
 
 ## Third-Party Links
 
-This site contains links to external websites, including FamilySearch, Facebook, and other genealogical resources. Some of them collect information directly from you, such as Zoom (meeting registration), Google Forms (our member poll), and Buy Me a Coffee (donations). Once you leave this site, you are subject to the privacy policies of those external sites. We are not responsible for their practices.
+This site contains links to external websites, including FamilySearch, Facebook, and other genealogical resources. Some of them collect information directly from you, such as Zoom (meeting registration), Google Forms (our member poll), and Buy Me a Coffee (contributions). Once you leave this site, you are subject to the privacy policies of those external sites. We are not responsible for their practices.
 
 ---
 

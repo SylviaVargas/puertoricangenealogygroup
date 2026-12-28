@@ -1597,6 +1597,18 @@ td:first-child {
   gap: var(--spacing-xl);
 }
 
+/* Stack the footer columns so the Connect column and support button stay on screen */
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--spacing-lg);
+  }
+
+  .footer-connect a {
+    overflow-wrap: anywhere;
+  }
+}
+
 .footer-about {
   margin-top: var(--spacing-lg);
 }
@@ -3235,6 +3247,12 @@ body.fc-modal-open {
   margin-top: var(--spacing-md);
   padding-top: var(--spacing-md);
   border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-coffee-text {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  margin: 0 0 0.75rem;
 }
 
 .btn-newsletter {

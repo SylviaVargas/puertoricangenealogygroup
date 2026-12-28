@@ -5,7 +5,7 @@ description: "Política de privacidad del sitio web del PuertoRicanGenealogy.org
 lang: es
 ref: privacy-policy
 permalink: /es/politica-de-privacidad/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 Esta Política de Privacidad explica qué información recopila el sitio web del PuertoRicanGenealogy.org (puertoricangenealogy.org), cómo se utiliza y cuáles son sus opciones.
@@ -63,7 +63,7 @@ El sitio proporciona enlaces de correo electrónico (`mailto:`) para ponerse en 
 
 ## Enlaces a Terceros
 
-Este sitio contiene enlaces a sitios web externos, incluidos FamilySearch, Facebook y otros recursos genealógicos. Algunos recopilan información directamente de usted, como Zoom (inscripción a las reuniones), Google Forms (nuestra encuesta para miembros) y Buy Me a Coffee (donaciones). Una vez que abandone este sitio, estará sujeto a las políticas de privacidad de esos sitios externos. No somos responsables de sus prácticas.
+Este sitio contiene enlaces a sitios web externos, incluidos FamilySearch, Facebook y otros recursos genealógicos. Algunos recopilan información directamente de usted, como Zoom (inscripción a las reuniones), Google Forms (nuestra encuesta para miembros) y Buy Me a Coffee (contribuciones). Una vez que abandone este sitio, estará sujeto a las políticas de privacidad de esos sitios externos. No somos responsables de sus prácticas.
 
 ---
 
