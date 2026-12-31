@@ -3674,6 +3674,13 @@ th.sorted-desc .sort-icon { opacity: 1; color: var(--color-red); }
 
 .pad-islandwide { color: var(--color-gray); font-style: italic; }
 
+/* Cross-listed town (also_covers): "Arecibo, also covers Quebradillas" */
+.pad-covers {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--color-gray);
+}
+
 .pad-empty {
   padding: var(--spacing-lg);
   text-align: center;

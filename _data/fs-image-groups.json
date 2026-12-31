@@ -1481,7 +1481,13 @@
     "year_end": 1858,
     "image_count": 20,
     "dgs": "117867883",
-    "url": "https://www.familysearch.org/search/film/117867883"
+    "url": "https://www.familysearch.org/search/film/117867883",
+    "also_covers": [
+      "quebradillas"
+    ],
+    "also_covers_names": [
+      "Quebradillas"
+    ]
   },
   {
     "muni_id": "arecibo",
@@ -1495,7 +1501,13 @@
     "year_end": 1858,
     "image_count": 17,
     "dgs": "117867881",
-    "url": "https://www.familysearch.org/search/film/117867881"
+    "url": "https://www.familysearch.org/search/film/117867881",
+    "also_covers": [
+      "morovis"
+    ],
+    "also_covers_names": [
+      "Morovis"
+    ]
   },
   {
     "muni_id": "arecibo",
@@ -1537,7 +1549,13 @@
     "year_end": 1858,
     "image_count": 134,
     "dgs": "117867907",
-    "url": "https://www.familysearch.org/search/film/117867907"
+    "url": "https://www.familysearch.org/search/film/117867907",
+    "also_covers": [
+      "ciales"
+    ],
+    "also_covers_names": [
+      "Ciales"
+    ]
   },
   {
     "muni_id": "arecibo",
@@ -1565,7 +1583,13 @@
     "year_end": 1858,
     "image_count": 24,
     "dgs": "117867878",
-    "url": "https://www.familysearch.org/search/film/117867878"
+    "url": "https://www.familysearch.org/search/film/117867878",
+    "also_covers": [
+      "hatillo"
+    ],
+    "also_covers_names": [
+      "Hatillo"
+    ]
   },
   {
     "muni_id": "arecibo",
@@ -1607,7 +1631,13 @@
     "year_end": 1858,
     "image_count": 28,
     "dgs": "117867880",
-    "url": "https://www.familysearch.org/search/film/117867880"
+    "url": "https://www.familysearch.org/search/film/117867880",
+    "also_covers": [
+      "camuy"
+    ],
+    "also_covers_names": [
+      "Camuy"
+    ]
   },
   {
     "muni_id": "arecibo",
@@ -3712,6 +3742,20 @@
   {
     "muni_id": "carolina",
     "muni_name": "Carolina",
+    "record_type": "censo-poblacional",
+    "title": "Censo Poblacional",
+    "volume": "CAROLINA Caja 21, Censo Poblacional",
+    "place": "Hormigueros, Puerto Rico",
+    "caja": "21",
+    "year_start": 1857,
+    "year_end": 1857,
+    "image_count": 8,
+    "dgs": "117868472",
+    "url": "https://www.familysearch.org/search/film/117868472"
+  },
+  {
+    "muni_id": "carolina",
+    "muni_name": "Carolina",
     "record_type": "enslavement",
     "title": "Padrón de Esclavos",
     "volume": "Caja 35, Padron de Esclavos",
@@ -5178,20 +5222,6 @@
     "image_count": 40,
     "dgs": "117868564",
     "url": "https://www.familysearch.org/search/film/117868564"
-  },
-  {
-    "muni_id": "hormigueros",
-    "muni_name": "Hormigueros",
-    "record_type": "censo-poblacional",
-    "title": "Censo Poblacional",
-    "volume": "CAROLINA Caja 21, Censo Poblacional",
-    "place": "Hormigueros, Puerto Rico",
-    "caja": "21",
-    "year_start": 1857,
-    "year_end": 1857,
-    "image_count": 8,
-    "dgs": "117868472",
-    "url": "https://www.familysearch.org/search/film/117868472"
   },
   {
     "muni_id": "isabela",

@@ -12,9 +12,16 @@
 #
 # Maintenance: add new entries at the top. Move old featured to non-featured.
 # To archive: move entries older than ~12 months to _data/news_archive_YYYY.yml
-- date: 2026-12-24
+- date: 2026-12-30
   category: features
   featured: true
+  title: "Padrones: Four Towns Gain Their First Record"
+  body: "Quebradillas, Hatillo, Ciales, and Morovis each have an 1858 padrón de jornaleros that FamilySearch files under Arecibo, the district head town. Each register now appears on its own town's page and in the Padrones Browser, along with Camuy's, and an 1857 census filed under Hormigueros now appears under Carolina, where its images show it belongs."
+  link: /tools/padrones/
+
+- date: 2026-12-24
+  category: features
+  featured: false
   title: "New: Teacher Personnel Files, 1905–1951"
   body: "Was there a teacher in your family? A new page lists 171 FamilySearch image groups of Puerto Rico teacher files by surname letter. They have no name index, so a regular FamilySearch search will not find them."
   link: /resources/teacher-personnel-files/

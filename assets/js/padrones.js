@@ -45,6 +45,7 @@
       colImages: 'Images',
       view: 'View',
       caja: 'Caja',
+      alsoCovers: 'Also covers',
       unknown: 'n/a',
       broadCentury: '1800s'
     },
@@ -68,6 +69,7 @@
       colImages: 'Imágenes',
       view: 'Ver',
       caja: 'Caja',
+      alsoCovers: 'Corresponde también a',
       unknown: 'n/d',
       broadCentury: '1800s'
     }
@@ -141,9 +143,15 @@
       // Island-wide rows have no municipality, so they have no region either.
       row._region = row.muni_id ? (muniRegions[row.muni_id] || '') : '';
       row._regionLabel = regionLabel(row._region);
+      // Cross-listed towns (also_covers): a register filed under Arecibo that is
+      // really Quebradillas' must be found from Quebradillas too, by town,
+      // region, and search.
+      row._coverIds = row.also_covers || [];
+      row._coverNames = row.also_covers_names || [];
+      row._coverRegions = row._coverIds.map(function (id) { return muniRegions[id] || ''; });
       row._search = fold([
         row.title, row.muni_name, row.place, row.caja, row._typeLabel, row._regionLabel
-      ].join(' '));
+      ].concat(row._coverNames).join(' '));
     });
   }
 
@@ -160,8 +168,12 @@
 
     data.forEach(function (row) {
       if (!row.muni_name) { hasUnassigned = true; return; }
-      if (region && row._region !== region) return;
-      if (!seen[row.muni_name]) { seen[row.muni_name] = true; munis.push(row.muni_name); }
+      var names = [row.muni_name].concat(row._coverNames);
+      var regs = [row._region].concat(row._coverRegions);
+      names.forEach(function (name, i) {
+        if (region && regs[i] !== region) return;
+        if (!seen[name]) { seen[name] = true; munis.push(name); }
+      });
     });
     munis.sort(function (a, b) { return a.localeCompare(b, 'es'); });
 
@@ -235,10 +247,10 @@
       }
       if (muni === '__none__') {
         if (row.muni_name) return false;
-      } else if (muni && row.muni_name !== muni) {
+      } else if (muni && row.muni_name !== muni && row._coverNames.indexOf(muni) === -1) {
         return false;
       }
-      if (region && row._region !== region) return false;
+      if (region && row._region !== region && row._coverRegions.indexOf(region) === -1) return false;
       if (type && row.record_type !== type) return false;
 
       // A group overlaps the requested window if it starts before the window
@@ -334,6 +346,13 @@
         ? '<a href="' + (lang === 'es' ? '/es/guia-municipios/' : '/tools/municipality-guide/')
           + esc(String(r.muni_id).replace(/_/g, '-')) + '/">' + esc(r.muni_name) + '</a>'
         : '<span class="pad-islandwide">' + esc(L.islandwide) + '</span>';
+      if (r._coverIds.length) {
+        muniCell += ' <span class="pad-covers">' + esc(L.alsoCovers) + ' '
+          + r._coverIds.map(function (id, j) {
+            return '<a href="' + (lang === 'es' ? '/es/guia-municipios/' : '/tools/municipality-guide/')
+              + esc(String(id).replace(/_/g, '-')) + '/">' + esc(r._coverNames[j]) + '</a>';
+          }).join(', ') + '</span>';
+      }
 
       var titleCell = esc(r.title);
       if (r.caja) {

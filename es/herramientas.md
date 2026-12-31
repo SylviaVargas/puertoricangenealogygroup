@@ -5,7 +5,7 @@ description: "Los 78 municipios de Puerto Rico en una guía con búsqueda: nombr
 lang: es
 permalink: /es/herramientas/
 ref: tools
-last_modified_at: 2026-05-18
+last_modified_at: 2026-12-30
 faqs:
   - q: "¿Qué es la Guía de Municipios de Puerto Rico?"
     a: "La Guía de Municipios cubre los 78 municipios de Puerto Rico con información útil para la investigación genealógica: nombre y fecha de fundación de la parroquia católica principal, fecha de inicio del registro civil, barrios principales, municipios vecinos y enlaces directos a las colecciones de FamilySearch para ese pueblo. Es la forma más rápida de orientar tu investigación a un lugar específico."
@@ -79,7 +79,7 @@ Herramientas, plantillas y guías para ayudarte a organizar y documentar tu inve
 <h3>Explorador de Padrones</h3>
 <span class="badge badge-available">✓ Disponible</span>
 <span class="badge badge-interactive">Con búsqueda</span>
-<p>729 grupos de imágenes sin indexar creados por el Gobierno de Puerto Rico: 707 de 21 municipios, más 22 de toda la isla. Con filtros por región, municipio, tipo de registro y año.</p>
+<p>729 grupos de imágenes sin indexar creados por el Gobierno de Puerto Rico: 707 de 24 municipios, más 22 de toda la isla. Con filtros por región, municipio, tipo de registro y año.</p>
 <p><strong>Incluye:</strong> Padrones de almas, padrones de jornaleros, censos poblacionales municipales y registros de esclavitud, con enlaces directos a las imágenes en FamilySearch</p>
 <ul>
 <li><a href="/es/herramientas/padrones/">Abrir el Explorador de Padrones</a></li>

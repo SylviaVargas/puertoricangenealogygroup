@@ -4,7 +4,7 @@ title: Resources
 lang: en
 permalink: /resources/
 ref: resources
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-30
 ---
 
 ## Puerto Rican Genealogy Resources
@@ -362,7 +362,7 @@ A curated collection of archives, databases, and tools for researching Puerto Ri
 <div class="card-lang">&#127482;&#127480; &#127477;&#127479;</div>
 <span class="badge badge-top-pick">Digital Collection</span> <span class="badge badge-free">Free</span>
 <div class="card-title">Padrones Browser &#8212; Gobierno de Puerto Rico Image Groups</div>
-<div class="card-desc">729 unindexed FamilySearch image groups, 707 from 21 municipalities plus 22 island-wide: padrones de almas, padrones de jornaleros, municipal population censuses, and enslavement records, filterable by region, municipality, record type, and year.</div>
+<div class="card-desc">729 unindexed FamilySearch image groups, 707 covering 24 municipalities plus 22 island-wide: padrones de almas, padrones de jornaleros, municipal population censuses, and enslavement records, filterable by region, municipality, record type, and year.</div>
 <details class="card-more">
 <summary>More details</summary>
 <p>These municipal records mostly predate civil registration, which began in 1885. Because they carry no name index, they never appear in a FamilySearch name search. The browser lets you filter to your municipality and date range, then links straight to the images. A free FamilySearch account is required to view them.</p>
@@ -621,7 +621,7 @@ Are you a town historian or know of a local digitized collection? <a href="{{ '/
 
 *Note: Inclusion of external links does not constitute endorsement. Always verify information from multiple sources.*
 
-<p class="page-last-updated">Page last updated: March 16, 2026</p>
+<p class="page-last-updated">Page last updated: December 30, 2026</p>
 
 <script>
 document.querySelectorAll('.filter-chip').forEach(function(btn) {

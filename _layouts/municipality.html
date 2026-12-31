@@ -339,6 +339,9 @@ layout: default
       </section>
 
       {% assign padrones = site.data['fs-image-groups'] | where: "muni_id", page.muni_id %}
+      {% comment %}Records filed under another town that also cover this one (also_covers, set by hand in prgg-admin/normalize_fs_images.py CURATED_CORRECTIONS).{% endcomment %}
+      {% assign padrones_cross = site.data['fs-image-groups'] | where_exp: "p", "p.also_covers contains page.muni_id" %}
+      {% assign padrones = padrones | concat: padrones_cross %}
       {% if padrones.size > 0 %}
       <section id="padrones" class="muni-section muni-padrones-section">
         <h2>{% if page.lang == 'es' %}Padrones y Censos Municipales{% else %}Padrones and Municipal Censuses{% endif %}</h2>
@@ -357,6 +360,7 @@ layout: default
             {% if padron.year_start %}<span class="muni-source-type">{{ padron.year_start }}{% if padron.year_end and padron.year_end != padron.year_start %}–{{ padron.year_end }}{% endif %}</span>{% endif %}
             {% capture padron_detail %}{% if padron.caja %}Caja {{ padron.caja }}{% endif %}{% if padron.caja and padron.image_count %} · {% endif %}{% if padron.image_count %}{{ padron.image_count }} {% if page.lang == 'es' %}imágenes{% else %}images{% endif %}{% endif %}{% endcapture %}
             {% if padron_detail != "" %}<span class="muni-source-desc">{{ padron_detail }}</span>{% endif %}
+            {% if padron.muni_id != page.muni_id %}<span class="muni-source-desc muni-padron-xref">{% if page.lang == 'es' %}Archivado bajo <a href="/es/guia-municipios/{{ padron.muni_id | replace: '_', '-' }}/">{{ padron.muni_name }}</a>{% else %}Filed under <a href="/tools/municipality-guide/{{ padron.muni_id | replace: '_', '-' }}/">{{ padron.muni_name }}</a>{% endif %}</span>{% elsif padron.also_covers %}<span class="muni-source-desc muni-padron-xref">{% if page.lang == 'es' %}Corresponde también a {% else %}Also covers {% endif %}{% for xid in padron.also_covers %}<a href="{% if page.lang == 'es' %}/es/guia-municipios/{% else %}/tools/municipality-guide/{% endif %}{{ xid | replace: '_', '-' }}/">{{ padron.also_covers_names[forloop.index0] }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</span>{% endif %}
           </li>
           {% endfor %}
         </ul>

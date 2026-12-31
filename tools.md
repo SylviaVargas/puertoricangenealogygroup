@@ -5,7 +5,7 @@ description: "All 78 Puerto Rico municipalities in one searchable guide — pari
 lang: en
 permalink: /tools/
 ref: tools
-last_modified_at: 2026-05-18
+last_modified_at: 2026-12-30
 faqs:
   - q: "What is the Puerto Rico Municipality Guide?"
     a: "The Municipality Guide covers all 78 Puerto Rico municipalities with information useful for genealogical research: the primary Catholic parish name and founding date, civil registry start date, major barrios, neighboring municipalities, and direct links to FamilySearch collections for that town. It is the fastest way to orient your research to a specific place."
@@ -79,7 +79,7 @@ Tools, templates, and guides to help you organize and document your Puerto Rican
 <h3>Padrones Browser</h3>
 <span class="badge badge-available">✓ Available</span>
 <span class="badge badge-interactive">Searchable</span>
-<p>729 unindexed image groups created by the Gobierno de Puerto Rico: 707 from 21 municipalities, plus 22 island-wide. Filterable by region, municipality, record type, and year.</p>
+<p>729 unindexed image groups created by the Gobierno de Puerto Rico: 707 covering 24 municipalities, plus 22 island-wide. Filterable by region, municipality, record type, and year.</p>
 <p><strong>Includes:</strong> Padrones de almas, padrones de jornaleros, municipal population censuses, and enslavement records, with direct links to the images on FamilySearch</p>
 <ul>
 <li><a href="/tools/padrones/">Open the Padrones Browser</a></li>

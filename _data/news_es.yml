@@ -13,9 +13,16 @@
 # Mantenimiento: agregar entradas nuevas al inicio. Cambiar featured anterior a false.
 # Para archivar: mover entradas con más de ~12 meses a _data/news_es_archive_YYYY.yml
 
-- date: 2026-12-24
+- date: 2026-12-30
   category: funciones
   featured: true
+  title: "Padrones: Cuatro Pueblos Reciben su Primer Registro"
+  body: "Quebradillas, Hatillo, Ciales y Morovis tienen cada uno un padrón de jornaleros de 1858 que FamilySearch archiva bajo Arecibo, la cabecera del distrito. Cada registro aparece ahora en la página de su propio pueblo y en el Explorador de Padrones, junto con el de Camuy, y un censo de 1857 archivado bajo Hormigueros aparece ahora bajo Carolina, donde sus imágenes muestran que corresponde."
+  link: /es/herramientas/padrones/
+
+- date: 2026-12-24
+  category: funciones
+  featured: false
   title: "Nuevo: Expedientes de Maestros, 1905–1951"
   body: "¿Hubo un maestro o una maestra en su familia? Una página nueva organiza por letra del apellido 171 grupos de imágenes de FamilySearch con expedientes de maestros de Puerto Rico. No tienen índice de nombres, así que una búsqueda normal en FamilySearch no los encuentra."
   link: /es/recursos/expedientes-de-maestros/
