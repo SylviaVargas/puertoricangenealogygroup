@@ -31,8 +31,10 @@ rm Gemfile.lock
 # First time or after dependency changes:
 bundle install
 
-# Local dev server:
-bundle exec jekyll serve
+# Local dev server (serve.sh = bundle exec jekyll serve --livereload, plus the
+# old _ruby4_patch.rb; scripts/serve-all.sh uses it too). Liquid 4.0.4 no longer
+# needs the patch (checked 2027-01-02), so bare `bundle exec jekyll serve` works.
+./serve.sh
 # → http://localhost:4000
 
 # If bundle install fails: delete Gemfile.lock and retry
@@ -254,7 +256,7 @@ External links do not need verification during editing (they change without noti
 1. Start the Jekyll server (from `puertoricangenealogygroup/`):
 
    ```bash
-   bundle exec jekyll serve
+   ./serve.sh
    ```
 
 2. Visit the affected page(s) at `http://localhost:4000`
