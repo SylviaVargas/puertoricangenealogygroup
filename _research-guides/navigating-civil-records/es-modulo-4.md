@@ -6,7 +6,7 @@ difficulty: intermediate
 lang: es
 permalink: /es/guias-investigacion/navegar-registros-civiles-modulo-4/
 ref: navigating-civil-records-module-4
-last_modified_at: 2026-02-25
+last_modified_at: 2027-01-02
 ---
 
 *Parte de la guía de enseñanza [Registros del Registro Civil de Puerto Rico (1885–Presente)](/es/guias-investigacion/navegar-registros-civiles/).*
@@ -29,7 +29,7 @@ La escritura española de finales del siglo XIX y principios del XX sigue conven
 
 **Puntos de práctica letra por letra:**
 
-- **La letra "V" vs. "B":** En el registro de 1905, localiza el apellido *Valentín*. Observa cómo se forma la "V" — una base puntiaguda con dos trazos hacia arriba. Compárala con la "B" en *Barrio*, que usa un trazo vertical con dos lazos redondeados. Estas dos letras se confunden frecuentemente en la transcripción.
+- **La letra "V" vs. "B":** En el registro de 1905, localiza el apellido *Valentín*. Observa cómo se forma la "V": una base puntiaguda con dos trazos hacia arriba. Compárala con la "B" en *Barrio*, que usa un trazo vertical con dos lazos redondeados. Estas dos letras se confunden frecuentemente en la transcripción y en la indexación de los censos. Una familia cuyo apellido es *Valentín* en los registros civiles originales puede aparecer como **Ballentín** o **Ballentin** en el índice del censo de EE. UU. de 1910 o 1920: la misma familia, indexada bajo otra letra. Busca siempre con V y con B cuando una búsqueda por apellido no dé resultados.
 - **La letra "S":** Localiza la firma de *Rodolfo Acosta* al pie del registro. Observa los lazos alargados y distintivos de la "S" típicos de la escritura oficial de principios del siglo XX — muy diferente de la "S" impresa moderna.
 
 > **Principio de paleografía:** Nunca transcribas una palabra de forma aislada. Lee siempre la palabra en el contexto de la oración que la rodea. Los registros civiles en español siguen fórmulas predecibles — conocer la fórmula te ayuda a descifrar una palabra poco clara según su posición en la entrada.
